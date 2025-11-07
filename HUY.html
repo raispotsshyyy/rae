@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kai's Flavored Chicken</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#DC2626',
+                        secondary: '#FEF3C7'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        
+        .brick-pattern {
+            background-image: url('C:/Users/Administrator/Desktop/HTML/background.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .chicken-mascot {
+            background-image: url('C:/Users/Administrator/Desktop/HTML/MASKOT.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header Navigation -->
+    <header class="bg-white shadow-sm">
+        <nav class="flex items-center justify-between px-8 py-4">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
+                    <img src="kai.png" alt="A beautiful sunset over the mountains" width="500" height="300" title="Sunset View">
+
+                </div>
+                <span class="font-['Pacifico'] text-xl text-gray-800">Kai's Flavored Chicken</span>
+            </div>
+            <div class="flex items-center space-x-8">
+                <a href="#" class="text-gray-700 hover:text-primary font-medium">HOME</a>
+                <a href="#" class="text-gray-700 hover:text-primary font-medium">MENU</a>
+                <a href="#" class="text-gray-700 hover:text-primary font-medium">PROMOS</a>
+                <a href="#" class="text-gray-700 hover:text-primary font-medium">CONTACT US</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="brick-pattern relative min-h-96 flex items-center justify-center">
+        <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+        <div class="relative z-10 text-center text-white px-8">
+            <div class="chicken-mascot w-24 h-24 mx-auto mb-6"></div>
+            <h1 class="text-5xl font-bold mb-2">Juicy chicken.</h1>
+            <h1 class="text-5xl font-bold mb-2">Legendary flavor.</h1>
+			<h1 class="text-5xl font-bold mb-2">Zero Regrets.</h1>
+            <button class="bg-primary hover:bg-red-700 text-white px-8 py-3 !rounded-button font-bold text-lg whitespace-nowrap transition-colors">
+                ORDER NOW
+            </button>
+        </div>
+		<div 
+    style="position: absolute; bottom: 0; right: 8%; width: 420px; height: 420px; background-image: url('C:/Users/Administrator/Pictures/MASKOT.png'); background-size: contain; background-repeat: no-repeat; background-position: bottom right;">
+  </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="bg-gray-50 py-4">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="flex items-center justify-center space-x-8">
+                <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium whitespace-nowrap">
+                    FLAVORED CHICKEN
+                </button>
+                <button class="text-gray-700 hover:text-primary px-6 py-2 font-medium whitespace-nowrap">
+                    MARINATED CHICKEN
+                </button>
+                <button class="text-gray-700 hover:text-primary px-6 py-2 font-medium whitespace-nowrap">
+                    BURGERS
+                </button>
+                <button class="text-gray-700 hover:text-primary px-6 py-2 font-medium whitespace-nowrap">
+                    PASTA/RICE
+                </button>
+                <button class="text-gray-700 hover:text-primary px-6 py-2 font-medium whitespace-nowrap">
+                    SWEET TREAT
+                </button>
+                <button class="text-gray-700 hover:text-primary px-6 py-2 font-medium whitespace-nowrap">
+                    SALTED EGG
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="grid grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('C:/Users/Administrator/Desktop/HTML/glazed.png')"></div>
+                    <div class="p-6">
+                        <div class="bg-primary text-white px-3 py-1 !rounded-button inline-block text-sm font-bold mb-3">
+                            ₱75
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">2 PCS</h3>
+                        <p class="text-gray-600 text-sm">+ RICE + FLAVOR</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=juicy%20fried%20chicken%20meal%20with%20rice%20and%20sauce%20restaurant%20food%20photography%20golden%20crispy%20coating%20delicious%20appetizing%20presentation&width=300&height=200&seq=chicken002&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <div class="bg-primary text-white px-3 py-1 !rounded-button inline-block text-sm font-bold mb-3">
+                            ₱145
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">4 PCS</h3>
+                        <p class="text-gray-600 text-sm">+ RICE + FLAVOR</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=family%20size%20fried%20chicken%20bucket%20meal%20with%20rice%20and%20sides%20restaurant%20food%20photography%20crispy%20golden%20chicken%20pieces%20delicious%20feast&width=300&height=200&seq=chicken003&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <div class="bg-primary text-white px-3 py-1 !rounded-button inline-block text-sm font-bold mb-3">
+                            ₱240
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">6 PCS</h3>
+                        <p class="text-gray-600 text-sm">+ RICE + FLAVOR</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Gallery -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">THE MANY MEMORIES</h2>
+            <div class="grid grid-cols-3 gap-6">
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img1.jpg')"></div>
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img2.jpg')"></div>
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img3.jpg')"></div>
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img4.jpg')"></div>
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img5.jpg')"></div>
+                <div class="h-48 bg-cover bg-center rounded-lg" style="background-image: url('C:/Users/Administrator/Desktop/HTML/img6.jpg')"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="grid grid-cols-3 gap-8">
+                <!-- Brand Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
+                            <i class="ri-restaurant-line text-white text-lg"></i>
+                        </div>
+                        <span class="font-['Pacifico'] text-xl">Juicy Chicken</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4">Legendary flavor that creates unforgettable memories with every bite.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-blue-500 text-xl"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-fill text-pink-500 text-xl"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-twitter-fill text-blue-400 text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span>info@juicychicken.com</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span>123 Flavor Street, Food City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Customer Reviews</h3>
+                    <div class="flex items-center space-x-2 mb-2">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <span class="text-sm text-gray-400">4.9/5</span>
+                    </div>
+                    <p class="text-sm text-gray-400">"Best chicken in town! The flavors are incredible and the service is amazing."</p>
+                    <p class="text-xs text-gray-500 mt-2">- Sarah Johnson</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2024 Juicy Chicken. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navigation-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('section:nth-child(3) button');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    categoryButtons.forEach(btn => {
+                        btn.classList.remove('bg-primary', 'text-white');
+                        btn.classList.add('text-gray-700', 'hover:text-primary');
+                    });
+                    
+                    this.classList.remove('text-gray-700', 'hover:text-primary');
+                    this.classList.add('bg-primary', 'text-white');
+                });
+            });
+        });
+    </script>
+
+    <script id="smooth-scrolling">
+        document.addEventListener('DOMContentLoaded', function() {
+            const orderButton = document.querySelector('button:contains("ORDER NOW")');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            if (orderButton) {
+                orderButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    document.querySelector('section:nth-child(4)').scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
